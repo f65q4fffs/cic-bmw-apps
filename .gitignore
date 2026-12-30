@@ -1,0 +1,45 @@
+# Fetched upstream SDK & LVGL sources (run tools/setup_sdk.py)
+.sdk/
+
+# Build artifacts & compiled binaries
+**/build/
+dist/
+*.so
+*.o
+*.a
+*.exe
+*.dll
+*.map
+*.elf
+*.bmp
+
+# Preview simulator persistence
+fs_data/
+fs_usb/
+
+# Proprietary BMW dumps, images, backups & secrets (NEVER commit these)
+*.img
+*.bin
+*.ifs
+*.iso
+*.lck
+*.fsc
+*.der
+*.key
+*.pem
+*.p12
+*.crt
+dumps/
+psdzdata/
+
+# Logs & caches
+*.log
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
